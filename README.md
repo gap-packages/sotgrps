@@ -23,7 +23,7 @@ User functions:
 groups of order `n`.
 
 - `AllSOTGroups(n)`: takes in a number `n` that factorises into at most
-4 primes or of the form `p^4q` (`p`, `q` are distinct primes), and
+4 primes or is of the form `p^4q` (`p`, `q` are distinct primes), and
 outputs a complete and duplicate-free list of isomorphism class
 representatives of the groups of order `n`. If a group is solvable, then
 it constructs the group using refined polycyclic presentations;

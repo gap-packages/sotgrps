@@ -15,13 +15,13 @@
 #! @Section Main functions
 #!
 #! In addition to the functions described below, the &SOTGrps; package also extends the
-#! the Small Groups Library as provided by the &SmallGrp; package: with &SOTGrps; loaded,
+#! Small Groups Library as provided by the &SmallGrp; package: with &SOTGrps; loaded,
 #! functions such as <C>NumberSmallGroups</C>, <C>SmallGroup</C> or <C>IdGroup</C>
-#! will work for orders support by &SOTGrps; but not by &SmallGrp;.
+#! will work for orders supported by &SOTGrps; but not by &SmallGrp;.
 #!
-#! Note: for orders support by &SOTGrps; *and* by &SmallGrp;, the respective ids as
+#! Note: for orders supported by &SOTGrps; *and* by &SmallGrp;, the respective ids as
 #! produced by <C>IdGroup</C> versus <C>IdSOTGroup</C> in general do not agree.
-#! In a future version we may provided functions to convert between them.
+#! In a future version we may provide functions to convert between them.
 
 #! @Description
 #!  takes in a number <A>n</A> that factorises into at most four primes or is of the form <M>p^4q</M> (<M>p</M>, <M>q</M> are distinct primes),
@@ -45,7 +45,7 @@
 DeclareGlobalFunction("AllSOTGroups");
 
 #! @Description
-#!  takes in a number <A>n</A> that factorises into at most four primes or of the form <M>p^4q</M> (<M>p</M>, <M>q</M> are distinct primes),
+#!  takes in a number <A>n</A> that factorises into at most four primes or is of the form <M>p^4q</M> (<M>p</M>, <M>q</M> are distinct primes),
 #!  and returns the number of isomorphism types of groups of order <A>n</A>.
 #! @Arguments n
 #! @BeginExampleSession
@@ -58,7 +58,7 @@ DeclareGlobalFunction("AllSOTGroups");
 DeclareGlobalFunction("NumberOfSOTGroups");
 
 #! @Description
-#!  takes in a pair of numbers <A>n, i</A>, where <A>n</A> factorises into at most four primes or of the form <M>p^4q</M> (<M>p</M>, <M>q</M> are distinct primes),
+#!  takes in a pair of numbers <A>n, i</A>, where <A>n</A> factorises into at most four primes or is of the form <M>p^4q</M> (<M>p</M>, <M>q</M> are distinct primes),
 #!  and returns the <A>i</A>-th group with respect to the ordering of
 #!  the list <C>AllSOTGroups(<A>n</A>)</C> without constructing all groups in the list.
 #!  The option of constructing a PcpGroup is available for solvable groups.
