@@ -11,7 +11,7 @@ joint paper "Groups whose order factorise into at most four primes"
 <https://doi.org/10.1016/j.jsc.2021.04.005>.
 
 Using this package requires GAP, you can get it from
-<https://www.gap-system.org/Download/>. If you have GAP installed, then
+<https://www.gap-system.org/install/>. If you have GAP installed, then
 please unzip the file into the pkg folder in GAP, and then simply run
 the command `LoadPackage("sotgrps")` in GAP.
 
@@ -59,7 +59,7 @@ constructed by `AllSOTGroups(n)`.
 ## References
 
 [1] X. Pan, Groups of small order type. MPhil thesis at Monash
-University. <https://xpan-eileen.github.io/documents/Thesis_Groups_of_small_order_type.pdf>
+University. <https://doi.org/10.26180/14903628.v1>
 
 [2] H. Dietrich, B. Eick, & X. Pan, Groups whose order factorise into at
 most four primes. In: Journal of Symbolic Computation (108) (2022), pp.
